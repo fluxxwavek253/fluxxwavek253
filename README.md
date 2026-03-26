@@ -3,11 +3,23 @@
 ###
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=fluxxwavek253&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+</div>
+
+###
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fluxxwavek253/fluxxwavek253/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fluxxwavek253/fluxxwavek253/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/fluxxwavek253/fluxxwavek253/output/pacman-contribution-graph.svg">
+</picture>
+
+###
+
+<div align="center">
   <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="60" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="60" alt="flutter logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
   <img width="12" />
@@ -26,23 +38,9 @@
 
 ###
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=fluxxwavek253&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fluxxwavek253/fluxxwavek253/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fluxxwavek253/fluxxwavek253/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/fluxxwavek253/fluxxwavek253/output/pacman-contribution-graph.svg">
-</picture>
-
-###
-
 <br clear="both">
 
-<img align="right" height="200" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUNd8vtLrSYplWS8GYms8xibbWJWuTRjUsnw&s"  />
+<img align="right" height="240" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUNd8vtLrSYplWS8GYms8xibbWJWuTRjUsnw&s"  />
 
 ###
 
